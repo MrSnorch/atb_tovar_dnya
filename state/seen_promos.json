@@ -11,9 +11,7 @@
     "loyalty",
     "vtm",
     "SaintNicholas",
-    "jacobs",
-    "black_friday",
-    "sale_tovary"
+    "jacobs"
   ],
   "promos": {
     "DC": {
@@ -87,19 +85,7 @@
       "url": "https://www.atbmarket.com/promo/jacobs",
       "end_time": "Dec 02, 2026 00:00:00",
       "first_seen": "2026-11-25 13:01"
-    },
-    "black_friday": {
-      "title": "Кожна п'ятниця знижкова",
-      "url": "https://www.atbmarket.com/promo/black_friday",
-      "end_time": "Nov 29, 2026 00:00:00",
-      "first_seen": "2026-11-26 10:01"
-    },
-    "sale_tovary": {
-      "title": "Суперціна",
-      "url": "https://www.atbmarket.com/promo/sale_tovary",
-      "end_time": "Nov 29, 2026 00:00:00",
-      "first_seen": "2026-11-27 00:01"
     }
   },
-  "last_check": "2026-11-28 23:01"
+  "last_check": "2026-11-29 00:01"
 }
