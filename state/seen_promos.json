@@ -10,8 +10,9 @@
     "vtm",
     "SaintNicholas",
     "jacobs",
-    "FREE",
-    "DC"
+    "monstrorik",
+    "Lactel",
+    "Stella_Artois"
   ],
   "promos": {
     "kupuydrugu": {
@@ -74,18 +75,24 @@
       "end_time": "Dec 02, 2026 00:00:00",
       "first_seen": "2026-11-25 13:01"
     },
-    "FREE": {
-      "title": "Безкоштовна доставка на перше замовлення",
-      "url": "https://www.atbmarket.com/promo/FREE",
-      "end_time": "Dec 01, 2026 00:00:00",
-      "first_seen": "2026-11-30 10:01"
+    "monstrorik": {
+      "title": "Твій Монстрорік",
+      "url": "https://www.atbmarket.com/promo/monstrorik",
+      "end_time": "Jan 12, 2027 00:00:00",
+      "first_seen": "2026-12-01 00:01"
     },
-    "DC": {
-      "title": "Відкрий безмежний всесвіт героїв DC в АТБ!",
-      "url": "https://www.atbmarket.com/promo/DC",
-      "end_time": "Dec 01, 2026 00:00:00",
-      "first_seen": "2026-11-30 10:01"
+    "Lactel": {
+      "title": "Lactel Protein",
+      "url": "https://www.atbmarket.com/promo/Lactel",
+      "end_time": "Jan 01, 2027 00:00:00",
+      "first_seen": "2026-12-01 00:01"
+    },
+    "Stella_Artois": {
+      "title": "Stella Artois",
+      "url": "https://www.atbmarket.com/promo/Stella_Artois",
+      "end_time": "Jan 01, 2027 00:00:00",
+      "first_seen": "2026-12-01 00:01"
     }
   },
-  "last_check": "2026-11-30 23:01"
+  "last_check": "2026-12-01 00:01"
 }
