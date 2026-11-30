@@ -9,7 +9,9 @@
     "loyalty",
     "vtm",
     "SaintNicholas",
-    "jacobs"
+    "jacobs",
+    "FREE",
+    "DC"
   ],
   "promos": {
     "kupuydrugu": {
@@ -71,7 +73,19 @@
       "url": "https://www.atbmarket.com/promo/jacobs",
       "end_time": "Dec 02, 2026 00:00:00",
       "first_seen": "2026-11-25 13:01"
+    },
+    "FREE": {
+      "title": "Безкоштовна доставка на перше замовлення",
+      "url": "https://www.atbmarket.com/promo/FREE",
+      "end_time": "Dec 01, 2026 00:00:00",
+      "first_seen": "2026-11-30 10:01"
+    },
+    "DC": {
+      "title": "Відкрий безмежний всесвіт героїв DC в АТБ!",
+      "url": "https://www.atbmarket.com/promo/DC",
+      "end_time": "Dec 01, 2026 00:00:00",
+      "first_seen": "2026-11-30 10:01"
     }
   },
-  "last_check": "2026-11-30 09:01"
+  "last_check": "2026-11-30 10:01"
 }
