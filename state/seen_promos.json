@@ -4,15 +4,13 @@
     "lvivske",
     "znyzhky",
     "znyzhky2",
-    "economy",
     "sale_tovari",
     "loyalty",
-    "vtm",
     "SaintNicholas",
-    "jacobs",
     "monstrorik",
     "Lactel",
-    "Stella_Artois"
+    "Stella_Artois",
+    "economy"
   ],
   "promos": {
     "kupuydrugu": {
@@ -39,12 +37,6 @@
       "end_time": "Dec 23, 2026 00:00:00",
       "first_seen": "2026-11-22 00:01"
     },
-    "economy": {
-      "title": "Економія",
-      "url": "https://www.atbmarket.com/promo/economy",
-      "end_time": "Dec 02, 2026 00:00:00",
-      "first_seen": "2026-11-25 00:01"
-    },
     "sale_tovari": {
       "title": "Суперціна",
       "url": "https://www.atbmarket.com/promo/sale_tovari",
@@ -57,23 +49,11 @@
       "end_time": "Dec 09, 2026 00:00:00",
       "first_seen": "2026-11-25 00:01"
     },
-    "vtm": {
-      "title": "Власні торгові марки АТБ",
-      "url": "https://www.atbmarket.com/promo/vtm",
-      "end_time": "Dec 02, 2026 00:00:00",
-      "first_seen": "2026-11-25 00:01"
-    },
     "SaintNicholas": {
       "title": "День Святого Миколая",
       "url": "https://www.atbmarket.com/promo/SaintNicholas",
       "end_time": "Dec 09, 2026 00:00:00",
       "first_seen": "2026-11-25 11:01"
-    },
-    "jacobs": {
-      "title": "Jacobs",
-      "url": "https://www.atbmarket.com/promo/jacobs",
-      "end_time": "Dec 02, 2026 00:00:00",
-      "first_seen": "2026-11-25 13:01"
     },
     "monstrorik": {
       "title": "Твій Монстрорік",
@@ -92,7 +72,13 @@
       "url": "https://www.atbmarket.com/promo/Stella_Artois",
       "end_time": "Jan 01, 2027 00:00:00",
       "first_seen": "2026-12-01 00:01"
+    },
+    "economy": {
+      "title": "Економія",
+      "url": "https://www.atbmarket.com/promo/economy",
+      "end_time": "Dec 09, 2026 00:00:00",
+      "first_seen": "2026-12-02 00:01"
     }
   },
-  "last_check": "2026-12-01 23:01"
+  "last_check": "2026-12-02 00:01"
 }
