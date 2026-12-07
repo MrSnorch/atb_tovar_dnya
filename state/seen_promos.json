@@ -1,6 +1,5 @@
 {
   "seen_slugs": [
-    "kupuydrugu",
     "lvivske",
     "znyzhky",
     "znyzhky2",
@@ -15,12 +14,6 @@
     "jacobs"
   ],
   "promos": {
-    "kupuydrugu": {
-      "title": "Купуй другу зі знижкою -50%",
-      "url": "https://www.atbmarket.com/promo/kupuydrugu",
-      "end_time": "Dec 08, 2026 00:00:00",
-      "first_seen": "2026-10-28 00:01"
-    },
     "lvivske": {
       "title": "Львівське Різдвяне",
       "url": "https://www.atbmarket.com/promo/lvivske",
@@ -94,5 +87,5 @@
       "first_seen": "2026-12-02 15:01"
     }
   },
-  "last_check": "2026-12-07 23:01"
+  "last_check": "2026-12-08 00:01"
 }
