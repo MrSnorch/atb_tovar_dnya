@@ -3,15 +3,14 @@
     "lvivske",
     "znyzhky",
     "znyzhky2",
-    "sale_tovari",
-    "loyalty",
-    "SaintNicholas",
     "monstrorik",
     "Lactel",
     "Stella_Artois",
-    "economy",
+    "Christmas_basket",
+    "sale_tovari",
+    "loyalty",
     "vtm",
-    "jacobs"
+    "micni"
   ],
   "promos": {
     "lvivske": {
@@ -23,7 +22,7 @@
     "znyzhky": {
       "title": "Знижка -20% за програмою Лояльності",
       "url": "https://www.atbmarket.com/promo/znyzhky",
-      "end_time": "Dec 23, 2026 00:00:00",
+      "end_time": "Dec 22, 2026 00:00:00",
       "first_seen": "2026-11-22 00:01"
     },
     "znyzhky2": {
@@ -31,24 +30,6 @@
       "url": "https://www.atbmarket.com/promo/znyzhky2",
       "end_time": "Dec 23, 2026 00:00:00",
       "first_seen": "2026-11-22 00:01"
-    },
-    "sale_tovari": {
-      "title": "Суперціна",
-      "url": "https://www.atbmarket.com/promo/sale_tovari",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-11-25 00:01"
-    },
-    "loyalty": {
-      "title": "Знижки -10% з програмою лояльності АТБ",
-      "url": "https://www.atbmarket.com/promo/loyalty",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-11-25 00:01"
-    },
-    "SaintNicholas": {
-      "title": "День Святого Миколая",
-      "url": "https://www.atbmarket.com/promo/SaintNicholas",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-11-25 11:01"
     },
     "monstrorik": {
       "title": "Твій Монстрорік",
@@ -68,24 +49,36 @@
       "end_time": "Jan 01, 2027 00:00:00",
       "first_seen": "2026-12-01 00:01"
     },
-    "economy": {
-      "title": "Економія",
-      "url": "https://www.atbmarket.com/promo/economy",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-12-02 00:01"
+    "Christmas_basket": {
+      "title": "Збирай кошик до свят в АТБ зі знижками до −50%!",
+      "url": "https://www.atbmarket.com/promo/Christmas_basket",
+      "end_time": "Dec 16, 2026 00:00:00",
+      "first_seen": "2026-12-09 00:01"
+    },
+    "sale_tovari": {
+      "title": "Суперціна",
+      "url": "https://www.atbmarket.com/promo/sale_tovari",
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-09 00:01"
+    },
+    "loyalty": {
+      "title": "Знижки -10% з програмою лояльності АТБ",
+      "url": "https://www.atbmarket.com/promo/loyalty",
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-09 00:01"
     },
     "vtm": {
       "title": "Власні торгові марки АТБ",
       "url": "https://www.atbmarket.com/promo/vtm",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-12-02 09:01"
+      "end_time": "Dec 16, 2026 00:00:00",
+      "first_seen": "2026-12-09 00:01"
     },
-    "jacobs": {
-      "title": "Jacobs",
-      "url": "https://www.atbmarket.com/promo/jacobs",
-      "end_time": "Dec 09, 2026 00:00:00",
-      "first_seen": "2026-12-02 15:01"
+    "micni": {
+      "title": "Ексклюзивна знижка з Карткою АТБ!",
+      "url": "https://www.atbmarket.com/promo/micni",
+      "end_time": "Dec 16, 2026 00:00:00",
+      "first_seen": "2026-12-09 00:01"
     }
   },
-  "last_check": "2026-12-08 23:01"
+  "last_check": "2026-12-09 00:01"
 }
