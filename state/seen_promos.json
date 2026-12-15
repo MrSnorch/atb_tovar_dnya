@@ -6,12 +6,11 @@
     "monstrorik",
     "Lactel",
     "Stella_Artois",
-    "Christmas_basket",
     "sale_tovari",
     "loyalty",
+    "Christmas_baskets",
     "vtm",
-    "micni",
-    "jacobs"
+    "micni"
   ],
   "promos": {
     "lvivske": {
@@ -50,12 +49,6 @@
       "end_time": "Jan 01, 2027 00:00:00",
       "first_seen": "2026-12-01 00:01"
     },
-    "Christmas_basket": {
-      "title": "Збирай кошик до свят в АТБ зі знижками до −50%!",
-      "url": "https://www.atbmarket.com/promo/Christmas_basket",
-      "end_time": "Dec 16, 2026 00:00:00",
-      "first_seen": "2026-12-09 00:01"
-    },
     "sale_tovari": {
       "title": "Суперціна",
       "url": "https://www.atbmarket.com/promo/sale_tovari",
@@ -68,24 +61,24 @@
       "end_time": "Dec 23, 2026 00:00:00",
       "first_seen": "2026-12-09 00:01"
     },
+    "Christmas_baskets": {
+      "title": "Збирай кошик до свят в АТБ зі знижками до −50%!",
+      "url": "https://www.atbmarket.com/promo/Christmas_baskets",
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-16 00:01"
+    },
     "vtm": {
       "title": "Власні торгові марки АТБ",
       "url": "https://www.atbmarket.com/promo/vtm",
-      "end_time": "Dec 16, 2026 00:00:00",
-      "first_seen": "2026-12-09 00:01"
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-16 00:01"
     },
     "micni": {
       "title": "Ексклюзивна знижка з Карткою АТБ!",
       "url": "https://www.atbmarket.com/promo/micni",
-      "end_time": "Dec 16, 2026 00:00:00",
-      "first_seen": "2026-12-09 00:01"
-    },
-    "jacobs": {
-      "title": "Jacobs",
-      "url": "https://www.atbmarket.com/promo/jacobs",
-      "end_time": "Dec 16, 2026 00:00:00",
-      "first_seen": "2026-12-09 15:01"
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-16 00:01"
     }
   },
-  "last_check": "2026-12-15 23:01"
+  "last_check": "2026-12-16 00:01"
 }
