@@ -10,7 +10,8 @@
     "loyalty",
     "Christmas_baskets",
     "vtm",
-    "micni"
+    "micni",
+    "jacobs"
   ],
   "promos": {
     "lvivske": {
@@ -78,7 +79,13 @@
       "url": "https://www.atbmarket.com/promo/micni",
       "end_time": "Dec 23, 2026 00:00:00",
       "first_seen": "2026-12-16 00:01"
+    },
+    "jacobs": {
+      "title": "Jacobs",
+      "url": "https://www.atbmarket.com/promo/jacobs",
+      "end_time": "Dec 23, 2026 00:00:00",
+      "first_seen": "2026-12-16 14:01"
     }
   },
-  "last_check": "2026-12-16 13:01"
+  "last_check": "2026-12-16 14:01"
 }
