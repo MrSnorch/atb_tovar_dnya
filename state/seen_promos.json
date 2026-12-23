@@ -9,7 +9,8 @@
     "sale_tovari",
     "loyalty",
     "vtm",
-    "micni"
+    "micni",
+    "Pepsi"
   ],
   "promos": {
     "lvivske": {
@@ -71,7 +72,13 @@
       "url": "https://www.atbmarket.com/promo/micni",
       "end_time": "Dec 30, 2026 00:00:00",
       "first_seen": "2026-12-23 00:01"
+    },
+    "Pepsi": {
+      "title": "Pepsi 2 л за вигідною ціною!",
+      "url": "https://www.atbmarket.com/promo/Pepsi",
+      "end_time": "Dec 27, 2026 00:00:00",
+      "first_seen": "2026-12-24 00:01"
     }
   },
-  "last_check": "2026-12-23 23:01"
+  "last_check": "2026-12-24 00:01"
 }
