@@ -10,7 +10,8 @@
     "loyalty",
     "vtm",
     "micni",
-    "Pepsi"
+    "Pepsi",
+    "jacobs"
   ],
   "promos": {
     "lvivske": {
@@ -78,7 +79,13 @@
       "url": "https://www.atbmarket.com/promo/Pepsi",
       "end_time": "Dec 27, 2026 00:00:00",
       "first_seen": "2026-12-24 00:01"
+    },
+    "jacobs": {
+      "title": "Jacobs",
+      "url": "https://www.atbmarket.com/promo/jacobs",
+      "end_time": "Dec 30, 2026 00:00:00",
+      "first_seen": "2026-12-24 14:01"
     }
   },
-  "last_check": "2026-12-24 13:01"
+  "last_check": "2026-12-24 14:01"
 }
