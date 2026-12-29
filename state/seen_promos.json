@@ -7,9 +7,8 @@
     "Huggies",
     "sale_tovari",
     "loyalty",
-    "vtm",
-    "micni",
-    "jacobs"
+    "Christmas__baskets",
+    "vtm"
   ],
   "promos": {
     "lvivske": {
@@ -54,24 +53,18 @@
       "end_time": "Jan 06, 2027 00:00:00",
       "first_seen": "2026-12-23 00:01"
     },
+    "Christmas__baskets": {
+      "title": "Збирай кошик до свят в АТБ зі знижками до −50%!",
+      "url": "https://www.atbmarket.com/promo/Christmas__baskets",
+      "end_time": "Jan 06, 2027 00:00:00",
+      "first_seen": "2026-12-30 00:01"
+    },
     "vtm": {
       "title": "Власні торгові марки АТБ",
       "url": "https://www.atbmarket.com/promo/vtm",
-      "end_time": "Dec 30, 2026 00:00:00",
-      "first_seen": "2026-12-23 00:01"
-    },
-    "micni": {
-      "title": "Ексклюзивна знижка з Карткою АТБ!",
-      "url": "https://www.atbmarket.com/promo/micni",
-      "end_time": "Dec 30, 2026 00:00:00",
-      "first_seen": "2026-12-23 00:01"
-    },
-    "jacobs": {
-      "title": "Jacobs",
-      "url": "https://www.atbmarket.com/promo/jacobs",
-      "end_time": "Dec 30, 2026 00:00:00",
-      "first_seen": "2026-12-24 14:01"
+      "end_time": "Jan 06, 2027 00:00:00",
+      "first_seen": "2026-12-30 00:01"
     }
   },
-  "last_check": "2026-12-29 23:01"
+  "last_check": "2026-12-30 00:01"
 }
