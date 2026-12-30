@@ -8,7 +8,8 @@
     "sale_tovari",
     "loyalty",
     "Christmas__baskets",
-    "vtm"
+    "vtm",
+    "micni"
   ],
   "promos": {
     "lvivske": {
@@ -64,7 +65,13 @@
       "url": "https://www.atbmarket.com/promo/vtm",
       "end_time": "Jan 06, 2027 00:00:00",
       "first_seen": "2026-12-30 00:01"
+    },
+    "micni": {
+      "title": "Ексклюзивна знижка з Карткою АТБ!",
+      "url": "https://www.atbmarket.com/promo/micni",
+      "end_time": "Jan 06, 2027 00:00:00",
+      "first_seen": "2026-12-30 09:01"
     }
   },
-  "last_check": "2026-12-30 08:01"
+  "last_check": "2026-12-30 09:01"
 }
