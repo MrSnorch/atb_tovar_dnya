@@ -1,10 +1,6 @@
 {
   "seen_slugs": [
-    "lvivske",
     "monstrorik",
-    "Lactel",
-    "Stella_Artois",
-    "Huggies",
     "sale_tovari",
     "loyalty",
     "Christmas__baskets",
@@ -12,35 +8,11 @@
     "micni"
   ],
   "promos": {
-    "lvivske": {
-      "title": "Львівське Різдвяне",
-      "url": "https://www.atbmarket.com/promo/lvivske",
-      "end_time": "Jan 01, 2027 00:00:00",
-      "first_seen": "2026-11-01 00:01"
-    },
     "monstrorik": {
       "title": "Твій Монстрорік",
       "url": "https://www.atbmarket.com/promo/monstrorik",
       "end_time": "Jan 12, 2027 00:00:00",
       "first_seen": "2026-12-01 00:01"
-    },
-    "Lactel": {
-      "title": "Lactel Protein",
-      "url": "https://www.atbmarket.com/promo/Lactel",
-      "end_time": "Jan 01, 2027 00:00:00",
-      "first_seen": "2026-12-01 00:01"
-    },
-    "Stella_Artois": {
-      "title": "Stella Artois",
-      "url": "https://www.atbmarket.com/promo/Stella_Artois",
-      "end_time": "Jan 01, 2027 00:00:00",
-      "first_seen": "2026-12-01 00:01"
-    },
-    "Huggies": {
-      "title": "Знижка до -46% на Huggies Extra Care Box",
-      "url": "https://www.atbmarket.com/promo/Huggies",
-      "end_time": "Jan 01, 2027 00:00:00",
-      "first_seen": "2026-12-18 15:01"
     },
     "sale_tovari": {
       "title": "Суперціна",
@@ -73,5 +45,5 @@
       "first_seen": "2026-12-30 09:01"
     }
   },
-  "last_check": "2026-12-31 23:01"
+  "last_check": "2027-01-01 00:01"
 }
